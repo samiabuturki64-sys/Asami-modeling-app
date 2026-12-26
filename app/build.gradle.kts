@@ -13,3 +13,14 @@ android {
         versionName = "0.1"
     }
 }
+android {
+compileoptions {
+sourceCompatibility = JavaVersion.VERSIONS_17
+targetCompatibility = JavaVersion.VERSIONS_17
+}
+}
+kotlin {
+compileroptions {
+jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.jvmTarget.jvm_17)
+}
+}
